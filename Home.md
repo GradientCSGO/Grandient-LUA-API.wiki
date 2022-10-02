@@ -6,19 +6,19 @@ Script location: %appdata%/Reflect/Scripts
 
 [[>] cheat](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/cheat)
 
-[[>] globals](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/globals)
+[[>] globals](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/globals)
 
-[[>] engine](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/engine)
+[[>] engine](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/engine)
 
-[[>] render](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/render)
+[[>] render](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/render)
 
-[[>] menu](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/menu)
+[[>] menu](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/menu)
 
-[[>] entity](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/entity)
+[[>] entity](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/entity)
 
-# [Callbacks](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Callbacks)
+# [Callbacks](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/Callbacks)
 
-# [Data types](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Data-types)
+# [Data types](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/Data-types)
 
-# [Config](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/Config-structure)
+# [Config](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/config-structure)
 
