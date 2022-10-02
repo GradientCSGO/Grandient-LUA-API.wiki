@@ -1,6 +1,6 @@
 Welcome to the Gradient LUA API documentation!
 
-Script location: %appdata%/Reflect/Scripts
+Script location: %appdata%/gradient/luas
 
 # Interfaces:
 
