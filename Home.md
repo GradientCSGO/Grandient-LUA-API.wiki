@@ -4,7 +4,7 @@ Script location: %appdata%/Reflect/Scripts
 
 # Interfaces:
 
-[[>] cheat](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/cheat)
+[[>] cheat](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/cheat)
 
 [[>] globals](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/globals)
 
