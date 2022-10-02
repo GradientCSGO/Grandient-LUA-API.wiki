@@ -1,4 +1,4 @@
-Welcome to the Reflect.codes LUA API documentation!
+Welcome to the Gradient LUA API documentation!
 
 Script location: %appdata%/Reflect/Scripts
 
