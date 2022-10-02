@@ -1,3 +1,3 @@
-# [config.ragebot](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/config.ragebot)
+# [config.ragebot](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/config.ragebot)
 
-# [config.antiaim](https://github.com/EcstasyVip/Ecstasy_LUA_API/wiki/config.antiaim)
+# [config.antiaim](https://github.com/GradientCSGO/Grandient-LUA-API/wiki/config.antiaim)
